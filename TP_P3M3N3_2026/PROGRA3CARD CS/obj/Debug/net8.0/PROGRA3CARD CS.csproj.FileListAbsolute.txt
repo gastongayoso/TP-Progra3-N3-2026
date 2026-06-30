@@ -1,0 +1,38 @@
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/PROGRA3CARD CS
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/PROGRA3CARD CS.deps.json
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/PROGRA3CARD CS.runtimeconfig.json
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/PROGRA3CARD CS.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/PROGRA3CARD CS.pdb
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/BouncyCastle.Cryptography.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/Google.Protobuf.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/K4os.Compression.LZ4.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/K4os.Compression.LZ4.Streams.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/K4os.Hash.xxHash.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/MySql.Data.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/System.Diagnostics.EventLog.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/System.IO.Pipelines.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/System.Security.Permissions.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/System.Windows.Extensions.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/ZstdSharp.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/runtimes/win-x64/native/comerr64.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/runtimes/win-x64/native/gssapi64.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/runtimes/win-x64/native/k5sprt64.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/runtimes/win-x64/native/krb5_64.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/runtimes/win-x64/native/krbcc64.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/bin/Debug/net8.0/runtimes/win/lib/net8.0/System.Windows.Extensions.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.csproj.AssemblyReference.cache
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.GeneratedMSBuildEditorConfig.editorconfig
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.AssemblyInfoInputs.cache
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.AssemblyInfo.cs
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.csproj.CoreCompileInputs.cache
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.sourcelink.json
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3C.85862D6A.Up2Date
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/refint/PROGRA3CARD CS.dll
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.pdb
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/PROGRA3CARD CS.genruntimeconfig.cache
+/home/gasthom/Documentos/PROGRAIII/TP-Progra3/TP_P3M3N3_2026/PROGRA3CARD CS/obj/Debug/net8.0/ref/PROGRA3CARD CS.dll
